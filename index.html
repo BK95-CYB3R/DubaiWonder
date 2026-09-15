@@ -74,54 +74,6 @@
 
         
 
-        .stamp-watermark {
-
-            position: absolute;
-
-            top: 45%; /* POSISI DINAIKKAN LAGI DARI 50% KE 45% */
-
-            left: 50%;
-
-            transform: translate(-50%, -50%) rotate(-25deg);
-
-            color: rgba(220, 53, 69, 0.6);
-
-            border: 4px solid rgba(220, 53, 69, 0.6);
-
-            border-radius: 10px;
-
-            padding: 10px 15px;
-
-            font-size: 13px;
-
-            font-weight: 900;
-
-            text-align: center;
-
-            text-transform: uppercase;
-
-            z-index: 10;
-
-            pointer-events: none;
-
-            width: 65%;
-
-            line-height: 1.4;
-
-            letter-spacing: 1px;
-
-            /* Efek Grunge */
-
-            mask-image: radial-gradient(#000 70%, transparent 100%);
-
-            mask-size: 3px 3px;
-
-            opacity: 0.7;
-
-        }
-
-        
-
         .content { position: relative; z-index: 2; color: var(--text-charcoal); }
 
         .header { text-align: center; margin-bottom: 20px; }
@@ -254,7 +206,7 @@
 
     <div class="input-group"><label>CATATAN</label><input type="text" id="inCatatan" value="dari thr bayu dubai" oninput="updateStruk()"></div>
 
-    <button class="btn-action" onclick="saveToGallery()">💾 SIMPAN STRUK</button>
+    <button class="btn-action" onclick="saveToGallery()">ðŸ’¾ SIMPAN STRUK</button>
 
 </div>
 
@@ -268,18 +220,6 @@
 
         
 
-        <div class="stamp-watermark">
-
-            HATI-HATI PENIPUAN<br>
-
-            MENGATASNAMAKAN<br>
-
-            FB: BAYU KURNIAWAN
-
-        </div>
-
-        
-
         <div class="content">
 
             <div class="header">
@@ -290,7 +230,7 @@
 
                 <div class="amount-main" id="displayNominalMain">Rp1.000.000</div>
 
-                <div id="displayTime" class="info-small">06 Mar 2026 • 01:32:40 WIB</div>
+                <div id="displayTime" class="info-small">06 Mar 2026 â€¢ 01:32:40 WIB</div>
 
                 <div id="displayRef" class="info-small">Ref ID: 2026030655911558</div>
 
@@ -472,7 +412,7 @@
 
         
 
-        document.getElementById('displayTime').innerText = `${day} ${month} ${year} • ${hh}:${min}:${ss} WIB`;
+        document.getElementById('displayTime').innerText = `${day} ${month} ${year} â€¢ ${hh}:${min}:${ss} WIB`;
 
 
 
